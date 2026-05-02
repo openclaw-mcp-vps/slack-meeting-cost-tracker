@@ -1,0 +1,3 @@
+// Prisma is intentionally not used in this project.
+// Persistence is implemented with filesystem JSON storage in lib/database.ts
+// to keep deployment simple and avoid ORM code generation requirements.
